@@ -1,8 +1,8 @@
 # How to Run this Task
 
-## Connect [joystick](joystick)
+## 1) Connect [joystick](joystick)
 		
-## Use StimTool
+## 2) Use StimTool
 PsychoPy coder view, then open the StimTool.py script and click green button run it.
 
 * Enter Subject Id .i.e A1234
@@ -12,5 +12,12 @@ PsychoPy coder view, then open the StimTool.py script and click green button run
 
 Note: Practice Session must be done first before scanner version
 
-## 5) Start
+## 3) Start
 Press OK to start the session.
+
+
+
+## Saved Files
+Output Data will get saved to `C:/StimTool/data/`
+If folder doesn't exist, StimTool will create it.
+To modify this location, it can be set in the `C:\StimTool-Driving\JustDriving.params` file under **output_dir**
