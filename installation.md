@@ -6,20 +6,23 @@
 1) [Download repo zip](https://github.com/laureate-institute-for-brain-research/Approach-Avoidance-Task/archive/main.zip)
 2) Move the **Approach-Avoidance-Task-main** folder to `C:\`
 
-## 2) Installation
-1) Install [PsychoPy3](https://www.psychopy.org/download.html)
+## 2) Install Stimtool
+This task requires psychopy version 1.80.06.
+All the necessary files can be downloaded [here](https://www.dropbox.com/s/7c8211p367zag98/StimTool_InstallationFiles.zip?dl=0).
 
-2) Install ASIO4ALL
-	Right now, this is necessary to decrease sound latency.  You may not need to take this step depending on your sound card/drivers.
-	ASIO4ALL_2_11_English.exe
-	Test latency by running sound_test.py.
-		An 'X' will appear and disappear a few times--there should also be a burst of white noise that occurs simultaneously if things are working properly.  If things are not, there may be a delay of ~400ms.
-3) Connect [joystick](joystick)
+Follow the `README.StimTool.txt` file to install all necessary components.
+
+
+## 3) Setup
+1) Connect [joystick](joystick)
 
 
 		
 ## 3) Running the driving task
-either run StimTool-shortcut or open PsychoPy coder view, then open the StimTool.py script and run it.
+PsychoPy coder view, then open the StimTool.py script and click green button run it.
 
-You can also go to the [Running Task](running-task) Page to get more info.
+* Enter Subject Id .i.e A1234
+* Enter Administrator Initials .i.e JT
+* Choose **AACOnly_PracticeSession_T1.TL** for practice version or Choose the **AACOnly_ScanSession_T1.TL** for scan version
 
+Note: Practice Session must be done first before scanner version
