@@ -18,6 +18,7 @@ Press OK to start the session.
 
 
 ## Saved Files
-Output Data will get saved to `C:/StimTool/data/`
+Output Data will get saved to `C:/AACOnly/TaskData/`
+
 If folder doesn't exist, StimTool will create it.
-To modify this location, it can be set in the `C:\StimTool-Driving\JustDriving.params` file under **output_dir**
+To modify this location, it can be set in the **.params** file in the **output_dir** variable.
