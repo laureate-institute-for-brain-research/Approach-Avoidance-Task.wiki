@@ -13,20 +13,8 @@ All the necessary files can be downloaded [here](https://www.dropbox.com/s/7c821
 Follow the `README.StimTool.txt` file to install all necessary components.
 
 
-## 3) Setup
-1) Connect [joystick](joystick)
+
+## Run
+Once you install it should be ready to [Run task](run)
 
 
-		
-## 4) Running the driving task
-PsychoPy coder view, then open the StimTool.py script and click green button run it.
-
-* Enter Subject Id .i.e A1234
-* Enter Administrator Initials .i.e JT
-* Choose **AACOnly_PracticeSession_T1.TL** for practice version or Choose the **AACOnly_ScanSession_T1.TL** for scan version
-
-
-Note: Practice Session must be done first before scanner version
-
-## 5) Start
-Press OK to start the session.
