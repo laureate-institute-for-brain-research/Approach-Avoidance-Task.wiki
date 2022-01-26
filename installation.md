@@ -55,6 +55,29 @@ The directory structure of the images are as follows:
 Be sure the images are in this format, otherwise the task will not work.
 
 If you do not have IAPS images, go to this [link](https://csea.phhp.ufl.edu/media/iapsmessage.html) to submit a request form.
+
+This task uses IAPS images in .gif format. To use the actual IAPS, copy the files in the the `ApproachAvoidanceConflict/media/images/` directory. 
+
+The directory structure of the sounds are as follows:
+```
+├── ApproachAvoidanceConflict
+│   ├── media
+│   │   ├── sounds
+│   │   │   ├── IADSNA
+│   │   │   │   ├── 106.aiff
+│   │   │   │   ├── ...aiff
+│   │   │   │   ├── ...aiff
+│   │   │   │   ├── ...aiff
+│   │   │   │   ├── ..
+│   │   │   └── IADSPA
+│   │   │       ├── 120.aiff
+│   │   │       ├── ....aiff
+│   │   │       ├── ....aiff
+│   │   │       ├── ....aiff
+│   │   │       ├── ...
+```
+
+
 You can also contact me: jtouthang@libr.net
 
 
