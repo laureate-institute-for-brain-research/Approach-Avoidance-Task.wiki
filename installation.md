@@ -54,6 +54,9 @@ The directory structure of the images are as follows:
 ```
 Be sure the images are in this format, otherwise the task will not work.
 
+If you do not have IAPS images, go to this [link](https://csea.phhp.ufl.edu/media/iapsmessage.html) to submit a request form.
+You can also contact me: jtouthang@libr.net
+
 
 
 
