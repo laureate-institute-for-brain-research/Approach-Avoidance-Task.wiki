@@ -56,7 +56,9 @@ Be sure the images are in this format, otherwise the task will not work.
 
 If you do not have IAPS images, go to this [link](https://csea.phhp.ufl.edu/media/iapsmessage.html) to submit a request form.
 
-This task uses IAPS images in .gif format. To use the actual IAPS, copy the files in the the `ApproachAvoidanceConflict/media/images/` directory. 
+
+It is the same for IADS sounds
+This task uses IADS sounds in .aiff format. To use the actual IAPS, copy the files in the the `ApproachAvoidanceConflict/media/sounds/` directory. 
 
 The directory structure of the sounds are as follows:
 ```
